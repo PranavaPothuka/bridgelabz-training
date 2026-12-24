@@ -1,28 +1,18 @@
-\# bridgelabz-training
 
-
+# bridgelabz-training
 
 Daily practice and assignments from the Capgemini training.
 
+## Branches
 
+- `main`: Overview and daily log
+- `dev`: Empty project skeleton
+- `feature/programming-element`: Programming elements and basic Java operations
+- `feature/practiceProblems`: Java practice problems
+## Daily log
 
-\## Branches
-
-\- `main`: overview and daily log
-
-\- `dev`: empty project skeleton
-
-\- `feature/\*`: topic-wise solutions
-
-
-
-\## Daily log
-
-
-
-| Date | Branch | Work done | Issues faced |
-
-| --- | --- | --- | --- |
-
-| 22-12-2026 | feature/programming-element | Completed 10 Java programming element practice programs | None |
-
+| Branch | Work done | Issues faced |
+| --- | --- | --- |
+| `feature/programming-element` | Added 10 Java programming element practice programs | None |
+| `feature/practiceProblems` | Added Java practice problem solutions | None |
+| `feature/programming-element` | Added Level 2 programming practice programs and modified existing files | None |
